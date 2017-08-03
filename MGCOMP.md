@@ -1,7 +1,3 @@
-# <strong> Welcome to the MGCOMP wiki!</strong>
-
-
-
 ## About MGCOMP 
 
 MGCOMP is a software with main objective to compare metagenomes. It provides different methodologies to realize the comparisons in which it is possible to realize different types of analyze in each one of them. 
