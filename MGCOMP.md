@@ -7,24 +7,11 @@ Each methodology has its procedures and its visualizations to arrive in specific
 In this wiki we will explain about all the methodologies and show how to use each one of them. 
 
 Methodologies currently avaiable:
-* [Identification and comparison of metagenomes signatures](##identification-and-comparison-of-metagenomes-signatures)
+* [Identification and comparison of metagenomes signatures](#identification-and-comparison-of-metagenomes-signatures)
 
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
+***
+***
+***
 
 
 # Methodologies
