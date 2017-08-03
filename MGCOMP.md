@@ -1,4 +1,4 @@
-# ABOUT
+# About
 
 MGCOMP is a software with main objective to compare metagenomes. It provides different methodologies to realize the comparisons in which it is possible to realize different types of analyze in each one of them. 
 
@@ -8,6 +8,9 @@ In this wiki we will explain about all the methodologies and show how to use eac
 
 
 
-# METHODOLOGIES
+# Methodologies
 
 ## Identification and comparison of metagenomes signatures
+
+
+***
