@@ -15,9 +15,6 @@ Methodologies currently avaiable:
 
 
 # Methodologies
-***
-***
-***
 
 ## Identification and comparison of metagenomes signatures
 
