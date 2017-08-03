@@ -11,6 +11,4 @@ In this wiki we will explain about all the methodologies and show how to use eac
 # Methodologies
 
 ## Identification and comparison of metagenomes signatures
-
-
-***
+To create a reference link, use two sets of square brackets. [[my internal link|internal-ref]] will link to the internal reference internal-ref.
