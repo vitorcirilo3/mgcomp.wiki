@@ -28,10 +28,14 @@ Beside of clustering, the paper also proposes a new visualization of metagenomes
 To use this methodology in MGCOMP you need realize the following steps:
 1. Go to the link [MGCOMP](https://www.google.com.br/)
 
-2. Import Data
-Matrix of taxons
-Matrix of functions
-Matrix of metadata (optional)
+2. Import Data and click <strong>Go to analyzes </strong>
+* Matrix of taxons
+* Matrix of functions
+* Matrix of metadata (optional)
+
+IMAGE
+
+3.
 ***
 
 ### Results 
