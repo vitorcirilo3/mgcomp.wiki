@@ -35,4 +35,6 @@ Beside of clustering, the paper also proposes a new visualization of metagenomes
 ***
 
 ### How to use
+To use this methodology in MGCOMP you need realize the following steps:
+1. Go to the link [MGCOMP](www.google.br)
 ***
