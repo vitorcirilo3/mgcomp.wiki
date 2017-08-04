@@ -1,3 +1,5 @@
+![mgcomp](https://user-images.githubusercontent.com/11093676/28966520-0be2efdc-78ed-11e7-827f-c998f688aa9f.png)
+
 # About
 
 MGCOMP is a software with main objective to compare metagenomes. It provides different methodologies to realize the comparisons in which it is possible to realize different types of analyze in each one of them. 
