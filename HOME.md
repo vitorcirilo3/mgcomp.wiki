@@ -25,4 +25,5 @@ In this work we propose a pipeline to identify and compare signatures of metagen
 Beside of clustering, the paper also proposes a new visualization of metagenomes comparison. This visualization utilizes a interactivity provided by Javascript to create a comparison with more details of information without to remove the possibility to analyze the data through of general view.
 
 ### Results 
+![terceira_tela1](https://user-images.githubusercontent.com/11093676/28966657-d1b0426e-78ed-11e7-9edf-ae47b0c8cd2b.png)
 
