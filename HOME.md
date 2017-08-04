@@ -29,9 +29,9 @@ To use this methodology in MGCOMP you need realize the following steps:
 1. Go to the link [MGCOMP](https://www.google.com.br/)
 
 2. Import Data
-* Matrix of taxons
-* Matrix of functions
-* Matrix of metadata (optional)
+Matrix of taxons
+Matrix of functions
+Matrix of metadata (optional)
 ***
 
 ### Results 
