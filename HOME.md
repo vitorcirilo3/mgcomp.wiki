@@ -24,6 +24,11 @@ In this work we propose a pipeline to identify and compare signatures of metagen
 
 Beside of clustering, the paper also proposes a new visualization of metagenomes comparison. This visualization utilizes a interactivity provided by Javascript to create a comparison with more details of information without to remove the possibility to analyze the data through of general view.
 
+### How to use
+To use this methodology in MGCOMP you need realize the following steps:
+1. Go to the link [MGCOMP](https://www.google.com.br/)
+***
+
 ### Results 
 ![terceira_tela1](https://user-images.githubusercontent.com/11093676/28966657-d1b0426e-78ed-11e7-9edf-ae47b0c8cd2b.png)
 
@@ -32,9 +37,4 @@ Beside of clustering, the paper also proposes a new visualization of metagenomes
 ![terceira_tela3](https://user-images.githubusercontent.com/11093676/28967123-1603698a-78f0-11e7-89a9-5d52bac8da90.png)
 
 ![terceira_tela4](https://user-images.githubusercontent.com/11093676/28967139-26db88fa-78f0-11e7-947f-1980a995a00a.png)
-***
-
-### How to use
-To use this methodology in MGCOMP you need realize the following steps:
-1. Go to the link [MGCOMP](https://www.google.com.br/)
 ***
