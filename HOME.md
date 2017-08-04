@@ -35,7 +35,7 @@ To use this methodology in MGCOMP you need realize the following steps:
 
 IMAGE
 
-3. Choose clustering e visualization - Bubbles
+3. Choose <strong> clustering e visualization - Bubbles </strong>
 
 IMAGE
 
