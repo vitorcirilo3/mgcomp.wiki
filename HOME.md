@@ -33,3 +33,6 @@ Beside of clustering, the paper also proposes a new visualization of metagenomes
 
 ![terceira_tela4](https://user-images.githubusercontent.com/11093676/28967139-26db88fa-78f0-11e7-947f-1980a995a00a.png)
 
+### How to use
+
+***
