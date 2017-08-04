@@ -35,10 +35,16 @@ To use this methodology in MGCOMP you need realize the following steps:
 
 IMAGE
 
-3.
+3. Choose clustering e visualization - Bubbles
+
+IMAGE
+
+4. Get your results
+
+IMAGE
 ***
 
-### Results 
+### Examples of results
 ![terceira_tela1](https://user-images.githubusercontent.com/11093676/28966657-d1b0426e-78ed-11e7-9edf-ae47b0c8cd2b.png)
 
 ![terceira_tela2](https://user-images.githubusercontent.com/11093676/28966751-46ef59ac-78ee-11e7-900d-c629a97f577d.png)
