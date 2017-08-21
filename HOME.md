@@ -1,4 +1,4 @@
-![mgcomp_white](https://user-images.githubusercontent.com/11093676/29500875-a5cf45f4-85fa-11e7-8aa2-05d787933860.png)
+![final4-version1_0](https://user-images.githubusercontent.com/11093676/29501158-cc08e1d8-85fc-11e7-99fa-20f83cddbb2a.png)
 
 # About
 
