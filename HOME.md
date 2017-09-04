@@ -9,7 +9,7 @@ Each methodology has its procedures and its visualizations to arrive in specific
 In this wiki we will explain about all the methodologies and their results, we also show how to use each one of them. 
 
 Methodologies currently avaiable in MGCOMP 1.0:
-* [Signature pattern cluster based in metagenomics and visualization analysis](#remo_teste)
+* [Signature pattern cluster based in metagenomics and visualization analysis](#remo-teste_rapaz)
 
 ***
 ***
