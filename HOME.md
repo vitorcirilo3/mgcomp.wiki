@@ -9,7 +9,7 @@ Each methodology has its procedures and its visualizations to arrive in specific
 In this wiki we will explain about all the methodologies and their results, we also show how to use each one of them. 
 
 Methodologies currently avaiable in MGCOMP 1.0:
-* [Signature pattern cluster based in metagenomics and visualization analysis](#Signature_pattern_cluster_based_in metagenomics_and_visualization_analysis)
+* [Signature pattern cluster based in metagenomics and visualization analysis](#Signature_pattern_cluster_based_in_metagenomics_and_visualization_analysis)
 
 ***
 ***
