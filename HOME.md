@@ -14,8 +14,7 @@ Methodologies currently avaiable in MGCOMP 1.0:
 ***
 ***
 ***
-
-
+# How to use MGCOMP
 # Methodologies
 
 ## Metagenomics-based signature pattern cluster and visualization analysis
