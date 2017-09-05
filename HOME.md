@@ -20,6 +20,21 @@ Methodologies currently avaiable in MGCOMP 1.0:
 * [Signature pattern cluster based in metagenomics and visualization analysis](#metagenomics-based-signature-pattern-cluster-and-visualization-analysis)
 
 # How to use MGCOMP
+To use the MGCOMP you need realize the following steps:
+1. Go to the link [MGCOMP](https://www.google.com.br/)
+
+2. Import Data and click <strong>Upload data</strong> (You also can use the TEST dataset)
+* Matrix of taxons
+* Matrix of functions
+* Matrix of metadata (optional)
+
+3. Click <strong>Run processes</strong>
+After the processes are finished you will be redirect to the <strong>results tab</strong>
+
+4. Go to <strong>tab results</strong>
+In the tab there are two sub-tabs. 
+- Summary sub-tab: Show the observation contigency table of taxons
+- Plot sub-tab: There is a sub-tab called <strong>comparative plots</strong>. Actually, you will find three comparative plots there. You can choose the one that is best for the type of information you want to know. 
 
 # Methodologies
 
@@ -28,26 +43,6 @@ Methodologies currently avaiable in MGCOMP 1.0:
 In this work we propose a pipeline to identify and compare signatures of metagenomas and correlate them with metadata. To be done these processes are manipulated a series of procedures and techniques of data mining, as filtering, selecting and clustering. As input to procedures and techniques were used abundance matrices of samples, that correspond to information of taxonomy, functional profile and metatada. These matrices pass to steps of pre-processing and processing  through of two consecutive steps of clustering to produce a new methodology to compare metagenomes, the first clustering of them is to create group of samples with similar functional profile. The second is using the taxonomy to create sub clusters of each group of samples. This way allows to realize a comparison from a new perspective, since they are used two types of information to get the results.  
 
 Beside of clustering, the paper also proposes a new visualization of metagenomes comparison. This visualization utilizes a interactivity provided by Javascript to create a comparison with more details of information without to remove the possibility to analyze the data through of general view.
-
-### How to use
-To use this methodology in MGCOMP you need realize the following steps:
-1. Go to the link [MGCOMP](https://www.google.com.br/)
-
-2. Import Data and click <strong>Go to analyzes </strong>
-* Matrix of taxons
-* Matrix of functions
-* Matrix of metadata (optional)
-
-IMAGE
-
-3. Choose <strong> clustering e visualization - Bubbles </strong>
-
-IMAGE
-
-4. Get your results
-
-IMAGE
-***
 
 ### Examples of results
 ![terceira_tela1](https://user-images.githubusercontent.com/11093676/28966657-d1b0426e-78ed-11e7-9edf-ae47b0c8cd2b.png)
