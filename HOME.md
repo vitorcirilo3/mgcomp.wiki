@@ -29,7 +29,7 @@ To use the MGCOMP you need realize the following steps:
 * Matrix of metadata (optional)
 
 3. Click <strong>Run processes</strong>
-After the processes are finished you will be redirect to the <strong>results tab</strong>
+- After the processes are finished you will be redirect to the <strong>results tab</strong>
 
 4. Go to <strong>tab results</strong>
 In the tab there are two sub-tabs. 
