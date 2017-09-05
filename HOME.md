@@ -41,9 +41,11 @@ To use the MGCOMP you need realize the following steps:
 
 In this work we propose a pipeline to identify and compare signatures of metagenomas and correlate them with metadata. To be done these processes are manipulated a series of procedures and techniques of data mining, as filtering, selecting and clustering. As input to procedures and techniques were used abundance matrices of samples, that correspond to information of taxonomy, functional profile and metatada. These matrices pass to steps of pre-processing and processing  through of two consecutive steps of clustering to produce a new methodology to compare metagenomes, the first clustering of them is to create group of samples with similar functional profile. The second is using the taxonomy to create sub clusters of each group of samples. This way allows to realize a comparison from a new perspective, since they are used two types of information to get the results.  
 
-Beside of clustering, the paper also proposes a new visualization of metagenomes comparison called <strong>Interactive Bubble Comparison</strong>. This visualization utilizes a interactivity provided by Javascript to create a comparison with more details of information without to remove the possibility to analyze the data through of general view. Examples of screenshoots of this visualization can be seen at [visualizatons section](#interactive-bubble-comparison), and one online example of it can be seen at [shiny.io](#interactive-bubble-comparison)
+Beside of clustering, the paper also proposes a new visualization of metagenomes comparison called <strong>Interactive Bubble Comparison</strong>. This visualization utilizes a interactivity provided by Javascript to create a comparison with more details of information without to remove the possibility to analyze the data through of general view. Some screenshoots of this visualization can be seen at [visualizatons section](#interactive-bubble-comparison) and one online example of it can be seen at our [shinyapps.io](#interactive-bubble-comparison)
 
-### Examples of results
+# Visualizations
+
+## Interactive Bubble Comparison
 ![terceira_tela1](https://user-images.githubusercontent.com/11093676/28966657-d1b0426e-78ed-11e7-9edf-ae47b0c8cd2b.png)
 
 ![terceira_tela2](https://user-images.githubusercontent.com/11093676/28966751-46ef59ac-78ee-11e7-900d-c629a97f577d.png)
@@ -52,7 +54,3 @@ Beside of clustering, the paper also proposes a new visualization of metagenomes
 
 ![terceira_tela4](https://user-images.githubusercontent.com/11093676/28967139-26db88fa-78f0-11e7-947f-1980a995a00a.png)
 ***
-
-# Visualizations
-
-## Interactive Bubble Comparison
