@@ -28,11 +28,9 @@ To use the MGCOMP you need realize the following steps:
 * Matrix of functions
 * Matrix of metadata (optional)
 
-3. Click <strong>Run processes</strong>
-- After the processes are finished you will be redirect to the <strong>results tab</strong>
+3. Click <strong>Run processes</strong>. After the processes are finished, you will be redirect to the <strong>results tab</strong>
 
-4. Go to <strong>tab results</strong>
-In the tab there are two sub-tabs. 
+4. Go to <strong>tab results</strong>. In this tab there are two sub-tabs. 
 - Summary sub-tab: Show the observation contigency table of taxons
 - Plot sub-tab: There is a sub-tab called <strong>comparative plots</strong>. Actually, you will find three comparative plots there. You can choose the one that is best for the type of information you want to know. 
 
