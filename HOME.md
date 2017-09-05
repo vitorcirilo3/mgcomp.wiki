@@ -3,6 +3,7 @@
 # Summary
 
 * [About](#about)
+* [How to use MGCOMP](#how-to-use-mgcomp)
 * [Methodologies](#methodologies)
 
 # About
