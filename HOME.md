@@ -3,7 +3,7 @@
 # Summary
 
 * [About](#about)
-
+* [Methodologies](#methodologies)
 
 # About
 
