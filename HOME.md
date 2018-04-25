@@ -44,7 +44,7 @@ In this work we propose a pipeline to identify and compare signatures of metagen
 Beside of clustering, the paper also proposes a new visualization of metagenomes comparison called <strong>Interactive Bubble Comparison</strong>. This visualization utilizes a interactivity provided by Javascript to create a comparison with more details of information without to remove the possibility to analyze the data through of general view. Some screenshoots of this visualization can be seen at [visualizatons section](#interactive-bubble-comparison) and one online example of it can be seen at our [shinyapps.io](#interactive-bubble-comparison)
 
 # Visualizations
-In this section it is possible to see some screenshots of visualizations avaiable in MGCOMP from our test datasets.  
+In this section it is possible to see some screenshots of visualizations avaiable in MGCOMP from the test datasets.  
 ## Interactive Bubble Comparison
 ![terceira_tela1](https://user-images.githubusercontent.com/11093676/28966657-d1b0426e-78ed-11e7-9edf-ae47b0c8cd2b.png)
 
