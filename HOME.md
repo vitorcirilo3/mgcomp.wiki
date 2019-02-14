@@ -22,7 +22,7 @@ Methodologies currently avaiable in MGCOMP 1.0:
 
 # How to use MGCOMP
 To use the MGCOMP you need realize the following steps:
-1. Go to the link [MGCOMP](https://www.google.com.br/)
+1. Go to the link [MGCOMP](https://vitorciriloaraujosantos.shinyapps.io/mgcomp/)
 
 2. Import Data and click <strong>Upload data</strong> (You also can use the TEST dataset)
 * Matrix of taxons
